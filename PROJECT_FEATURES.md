@@ -18,3 +18,11 @@
 
 \- Groomer can track service progress.
 
+\## T-02: Add grooming notes
+
+
+
+\- Groomer can add grooming notes.
+
+\- Notes are saved under the correct pet record.
+

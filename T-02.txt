@@ -1,0 +1,12 @@
+Card ID: T-02
+
+User Story:
+
+As a Groomer,
+I want to add grooming notes,
+So that I can keep records of the pet's grooming service.
+
+Acceptance Criteria:
+
+1. Grooming notes can be added.
+2. Grooming notes are saved under the correct pet record.
