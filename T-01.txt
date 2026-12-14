@@ -1,0 +1,9 @@
+user story :As a groomer, I want to update grooming status,So that I can track service  progress.
+
+Acceptance Criteria:
+
+1.Grooming status can be changed
+
+2.updated status can be saved   
+
+3. Groomer can track service progress.
